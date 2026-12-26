@@ -14,7 +14,7 @@ public class Main {
         SwingUtilities.invokeLater(new Runnable() {
             @Override
             public void run() {
-                main LoginFrame loginFrame = new LoginFrame();
+                LoginFrame loginFrame = new LoginFrame();
                 loginFrame.setVisible(true);
             }
         });
